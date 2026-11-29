@@ -609,6 +609,14 @@
             border-top: 1px solid rgba(74, 85, 104, 0.15);
         }
 
+        .publication-figure--sfn {
+            background: var(--white);
+        }
+
+        .publication-figure--sfn img {
+            object-fit: contain;
+        }
+
         .publication-title {
             color: var(--secondary-blue);
             font-size: 1.2rem;
@@ -965,7 +973,7 @@
             <div class="hero-text">
                 <h1>Hi, I'm <span class="typewriter">Sophie Shi</span></h1>
                 <p class="subtitle">Focus on Machine Learning • Expected Graduation December 2027</p>
-                <p>I am a Ph.D. candidate at Duke University in the <a href="https://www.tdunnlab.org/" target="_blank" rel="noopener noreferrer">Tim Dunn Lab</a>, working on deep learning and machine learning. I specialize in AI/ML, <strong>computer vision, 3D pose estimation, and video-based motion analysis</strong>.</p>
+                <p>I am a Ph.D. candidate at Duke University in the <a href="https://www.tdunnlab.org/" target="_blank" rel="noopener noreferrer">Tim Dunn Lab</a>, working on deep learning and machine learning. I specialize in <strong>AI/ML and computer vision</strong>, with research interests in VLMs, video understanding, world models, robotic vision, and video generation.</p>
                 <p>I am seeking an internship for <strong>summer/fall 2027</strong>, and full-time roles starting in January 2028.</p>
                 <div class="cta-buttons">
                     <a href="#projects" class="btn btn-primary">View My Work</a>
@@ -1113,6 +1121,9 @@
                         <li>Set up a multi-camera motion capture system for specific diagnostic tasks and daily activity recording.</li>
                         <li>Performed hand tracking analysis (finger tapping) and gait analysis for Parkinson’s disease behavior phenotyping.</li>
                     </ul>
+                    <div class="project-links">
+                        <a href="https://www.nature.com/articles/s41531-026-01512-7" class="project-link link-github">Paper</a>
+                    </div>
                 </div>
             </div>
 
@@ -1170,13 +1181,16 @@
             <div class="publication-group">
                 <h3 class="publication-group-title">Publications &amp; Conferences</h3>
                 <article class="publication-card fade-in">
-                    <div class="publication-figure">SfN 2026</div>
+                    <div class="publication-figure publication-figure--stacked publication-figure--sfn">
+                        <img src="images/sfn1.png" alt="Single-camera video pipeline for 3D pose reconstruction and seizure semiology detection">
+                        <img src="images/sfn2.png" alt="Motor distance heatmap and seizure spectrograms">
+                    </div>
                     <div>
                         <h3 class="publication-title">Automated Quantitative Phenotyping of Seizure Semiology Using 3D Poses Reconstructed from Routine Epilepsy Monitoring Unit Single-camera Videos</h3>
                         <p class="publication-authors"><strong>Shi Y</strong>, Agashe S, Dunn T.W.</p>
                         <ul class="publication-description experience-highlights">
                             <li>Oral presentation (5% of all accepted submissions).</li>
-                            <li>Trainee Professional Development Award recipient.</li>
+                            <li>Trainee Professional Development Award Winner.</li>
                         </ul>
                         <div class="publication-meta">
                             <span class="publication-venue">SfN Neuroscience 2026</span>
@@ -1186,7 +1200,9 @@
                 </article>
 
                 <article class="publication-card fade-in">
-                    <div class="publication-figure">npj PD</div>
+                    <div class="publication-figure">
+                        <img src="images/pd.png" alt="Figure from the npj Parkinson’s Disease movement quantification paper">
+                    </div>
                     <div>
                         <h3 class="publication-title">
                             <a href="https://www.nature.com/articles/s41531-026-01512-7">Explainable 3D multi-scale movement quantification automates motor assessments and estimates Parkinson’s disease duration</a>
@@ -1256,9 +1272,9 @@
                     <div class="publication-figure">In Prep</div>
                     <div>
                         <h3 class="publication-title">DANNCE-step: a pipeline for precise, automated quantification of motor dysfunction in rodent models of stroke</h3>
-                        <p class="publication-authors"><strong>Shi Y*</strong>, Lyu S*, et al.</p>
+                        <p class="publication-authors"><strong>Shi Y*</strong>, Lyu S*, Erning K, Phan NV, Irengo R, Pasinsky A, Wu JH, Li T, Ouyang Y, Onweller LA, Amelung C, Segura T, Dunn TW</p>
                         <div class="publication-meta">
-                            <span class="publication-status in-preparation">In Preparation</span>
+                            <span class="publication-status in-preparation">In preparation for Nature Cardiovascular Research</span>
                         </div>
                     </div>
                 </article>
